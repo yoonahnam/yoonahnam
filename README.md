@@ -55,7 +55,7 @@
 
 ### 🏆 Awards
 
-🏅 **2026 산학협력프로젝트 성과발표회 | 우수상** – *AI Agent Harness* (2026)
+🏅 **2026 산학협력프로젝트 성과발표회 | 우수상** – *AI Agent Harness* (2026.12)
 
 🏅 **ICT AWARD KOREA 2026 | Silver Award** (KIPS President's Award. 한국정보처리학회장상) – *Pillioo* (2026.07)
 
