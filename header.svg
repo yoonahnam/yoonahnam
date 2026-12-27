@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="Hi, I'm Yoonah Nam. I take services from idea to launch.">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; fill: #fff; text-anchor: middle; }
+    .name { font-size: 46px; font-weight: 600; animation: rise 1s ease-out both; }
+    .line { font-size: 22px; opacity: 0; animation: swap 12s ease-in-out infinite; }
+    .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; }
+    .hand { font-size: 44px; transform-origin: 686px 104px; animation: wave 3s ease-in-out infinite; }
+    .w1 { animation: drift 9s linear infinite; }
+    .w2 { animation: drift 15s linear infinite reverse; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes swap {
+      0% { opacity: 0; transform: translateY(12px); }
+      5%, 29% { opacity: 1; transform: none; }
+      33%, 100% { opacity: 0; transform: translateY(-12px); }
+    }
+    @keyframes wave {
+      0%, 50%, 100% { transform: rotate(0); }
+      10%, 30% { transform: rotate(16deg); }
+      20%, 40% { transform: rotate(-10deg); }
+    }
+    @keyframes drift { to { transform: translateX(-900px); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .l1 { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12304a"/>
+      <stop offset="1" stop-color="#1f7a80"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="240" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="240" fill="url(#g)"/>
+    <path class="w2" fill="#fff" opacity=".08" d="M0 190Q112 160 225 190T450 190T675 190T900 190T1125 190T1350 190T1575 190T1800 190V240H0Z"/>
+    <path class="w1" fill="#fff" opacity=".12" d="M0 208Q112 184 225 208T450 208T675 208T900 208T1125 208T1350 208T1575 208T1800 208V240H0Z"/>
+    <text class="name" x="425" y="102">Hi, I'm Yoonah Nam</text>
+    <text class="hand" x="680" y="102">👋</text>
+    <text class="line l1" x="450" y="150">I take services from idea to launch</text>
+    <text class="line l2" x="450" y="150">Plan → Build → Deploy → Listen to users</text>
+    <text class="line l3" x="450" y="150">Building for users around the world</text>
+  </g>
+</svg>
