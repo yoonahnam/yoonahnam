@@ -1,14 +1,15 @@
 <h1 align="center">Hi, I'm Yoonah Nam 👋</h1>
 
-<p align="center"><b>Developer who plans new services, launches them on the web, and aims to turn them into businesses</b></p>
+<p align="center"><b>Product-minded developer who takes services from idea to launch, for users around the world</b></p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- Interested in **AI** and **security**
-- Passionate about **monetization** and **startups** — turning ideas into real businesses
-- Exploring **cloud (AWS, Azure)**, real-time data pipelines, **RAG**, and **LLM agents**
+- Building web services **end to end**: planning, development, deployment, and user feedback
+- Launching for **global users**: shipped LowBite to 74 users in 7 countries
+- Working across **backend, cloud (AWS, Azure), and AI (RAG, LLM agents)**
+- Aiming to turn ideas into **real businesses**
 - 📫 yoona120808@gmail.com
 
 ### 🔗 Connect with Me
