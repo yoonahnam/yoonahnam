@@ -44,19 +44,21 @@
 
 | Date | Project | Description | Role |
 |:---:|:---:|---|---|
-| 2026.09<br>~ 2026.12 | [FinPOP](https://github.com/yoonahnam/FinPOP) | AI와 대결하며 금융 퀴즈를 푸는 보드게임형 Android 학습 앱 | **인증 · 뉴스 · 프로필** (3인 팀)<br>Google/게스트 로그인, 뉴스 탭·시장 지표,<br>게임 대기방, 퀴즈 보관함 조회 |
-| 2026.09<br>~ 2026.11 | AI Agent Harness<br>(private) | 자연어 요구사항을 PRD → 명세 → 코드 → 실행 결과까지 이어주는 Agent Harness<br>*SW중심대학 산학협력 · 잇다(itda)* | **AI Part** (5인 팀)<br>빌드·테스트 실패 시 자동 수정·재검증 루프,<br>선행 연구 조사 |
-| 2026.10<br>~ 2026.11 | SM-DATA<br>(private) | 교과목 1,522개를 분석해 인문·사회 × AI 마이크로디그리 10개 설계<br>*2026 SM-Data 공모전* | **텍스트 분석 · 군집화**<br>ko-sroberta 임베딩 + UMAP + HDBSCAN |
-| 2026.09<br>~ 2026.11 | DataBloom<br>(private) | 119 신고 음성 기반 응급상황 인식<br>*2026 데이터+AI 크리에이터 캠프 대학부 예선* | **신고자/119대원 화자 분류** (4인 팀)<br>log-mel + ResNet, Val. Acc 91.42% |
-| 2026.08 | SecretSong<br>[A1](https://github.com/yoonahnam/A1Producer-secret) · [A2](https://github.com/yoonahnam/A2Consumer-secret) | 보안 로그를 실시간 분석하고, 담당자 승인 후 IP를 차단하는 SOAR 시스템 | **로그 수집 · 위험도 분석**<br>Producer/Consumer Lambda, Kinesis |
-| 2026.06<br>~ 진행 중 | H-IMFS<br>(private) | FUSE 파일시스템에 HMAC·Merkle Tree 무결성 검증을 더하는 C 프로젝트 | **Contributor**<br>메모리 안전성 점검(ASan), 무결성 검증 안정화 |
-| 2026.04<br>~ 2026.07 | Pillioo<br>[Server](https://github.com/pillioo/pillioo-server) · [Client](https://github.com/pillioo/pillioo-client) | 의약품 회수 공고와 약국 재고를 연결하는 RAG 기반 약무 플랫폼<br>🏅 *ICT AWARD KOREA 2026 Silver* | **백엔드 · 인프라**<br>대시보드·재고 API, AWS |
-| 2026.03<br>~ 2026.06 | [LowBite](https://github.com/yoonahnam/Lowbite) | YouTube 레시피를 저칼로리 버전으로 바꿔주는 서비스<br>*7개국 사용자 74명 · 콘텐츠 도달 8.9K+* | **단독 개발 · 배포** (팀 기획) |
-| 2025.12<br>~ 2026.01 | Plant for Me | 집 환경과 취향에 맞는 반려식물을 추천하는 Azure 기반 서비스 | **ML · RAG 파이프라인** (4인 팀)<br>Gradio 앱 |
+| 2026.09<br>~ 2026.12 | [FinPOP](https://github.com/yoonahnam/FinPOP) | AI와 대결하며 금융 퀴즈를 푸는 보드게임형 Android 학습 앱 | 인증 · 뉴스 · 프로필 (3인 팀)<br>Google/게스트 로그인, 뉴스 탭·시장 지표,<br>게임 대기방, 퀴즈 보관함 조회 |
+| 2026.09<br>~ 2026.11 | AI Agent Harness<br>(private) | 자연어 요구사항을 PRD → 명세 → 코드 → 실행 결과까지 이어주는 Agent Harness<br>*SW중심대학 산학협력 · 잇다(itda)*<br>🏅 *산학협력프로젝트 성과발표회 우수상* | AI Part (5인 팀)<br>빌드·테스트 실패 시 자동 수정·재검증 루프,<br>선행 연구 조사 |
+| 2026.10<br>~ 2026.11 | SM-DATA<br>(private) | 교과목 1,522개를 분석해 인문·사회 × AI 마이크로디그리 10개 설계<br>*2026 SM-Data 공모전* | 텍스트 분석 · 군집화<br>ko-sroberta 임베딩 + UMAP + HDBSCAN |
+| 2026.09<br>~ 2026.11 | [DataBloom](https://github.com/yoonahnam/119-speaker-classification) | 119 신고 음성 기반 응급상황 인식<br>*2026 데이터+AI 크리에이터 캠프 대학부 예선* | 신고자/119대원 화자 분류 (4인 팀)<br>log-mel + ResNet, Val. Acc 91.42% |
+| 2026.08 | SecretSong<br>[A1](https://github.com/yoonahnam/A1Producer-secret) · [A2](https://github.com/yoonahnam/A2Consumer-secret) | 보안 로그를 실시간 분석하고, 담당자 승인 후 IP를 차단하는 SOAR 시스템 | 로그 수집 · 위험도 분석<br>Producer/Consumer Lambda, Kinesis |
+| 2026.06<br>~ 진행 중 | H-IMFS<br>(private) | FUSE 파일시스템에 HMAC·Merkle Tree 무결성 검증을 더하는 C 프로젝트 | Contributor<br>메모리 안전성 점검(ASan), 무결성 검증 안정화 |
+| 2026.04<br>~ 2026.07 | Pillioo<br>[Server](https://github.com/pillioo/pillioo-server) · [Client](https://github.com/pillioo/pillioo-client) | 의약품 회수 공고와 약국 재고를 연결하는 RAG 기반 약무 플랫폼<br>🏅 *ICT AWARD KOREA 2026 Silver* | 백엔드 · 인프라<br>대시보드·재고 API, AWS |
+| 2026.03<br>~ 2026.06 | [LowBite](https://github.com/yoonahnam/Lowbite) | YouTube 레시피를 저칼로리 버전으로 바꿔주는 서비스<br>*7개국 사용자 74명 · 콘텐츠 도달 8.9K+* | 단독 개발 · 배포 (팀 기획) |
+| 2025.12<br>~ 2026.01 | Plant for Me | 집 환경과 취향에 맞는 반려식물을 추천하는 Azure 기반 서비스 | ML · RAG 파이프라인 (4인 팀)<br>Gradio 앱 |
 
 ---
 
 ### 🏆 Awards
+
+🏅 **2026 산학협력프로젝트 성과발표회 | 우수상** – *AI Agent Harness* (2026)
 
 🏅 **ICT AWARD KOREA 2026 | Silver Award** (KIPS President's Award. 한국정보처리학회장상) – *Pillioo* (2026.07)
 
